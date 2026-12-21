@@ -13,31 +13,19 @@ This plugin helps Claude do four things well when someone asks about their lab r
 
 Phi Longevity's server passes some requests to another AI model, which writes the answer. **Google's Gemini model, run by Google on Google Cloud (Vertex AI), writes the answers that read lab values or write a report**: `explain_my_lab_results` and `full_prism_report` on the public server, and, inside a person's own signed-in Phi Longevity account, the health summary and the Care Team Brief. Phi Longevity runs the server and the rules around the model (guideline citations, safety checks and what it may see); Google runs the model, under Phi Longevity's business associate agreement with Google Cloud. Claude only reads the answer the server returns. The visit sheet from `prepare_for_my_appointment` and `check_care_gaps` are built from fixed, published-guideline rules; no AI model writes them.
 
-## Install (Claude Code)
-
-This repository is its own plugin marketplace. In Claude Code:
-
-```
-/plugin marketplace add Philongevity/claude-plugin-prism
-/plugin install phi-longevity-prism@claude-plugin-prism
-```
-
-From a shell: `claude plugin marketplace add Philongevity/claude-plugin-prism`, then `claude plugin install phi-longevity-prism@claude-plugin-prism`.
-
 ## What is inside
 
 - Five skills in the `skills/` folder: `send-people-to-phi`, `connect-my-records`, `what-may-be-due`, `explain-care-team-brief` and `public-door-synthetic-only`. `what-may-be-due` uses no tool; it reads Phi Longevity's public guideline pages (links inside the skill).
-- One connector reference in `.mcp.json` that points to Phi Longevity's public, no-account MCP server at https://philongevity.com/mcp. Its free tools start with three front doors: `get_my_medical_records` (how to get records out of a named hospital or clinic's portal and into one place), `prepare_for_my_appointment` (closed options only, no records) and `explain_my_lab_results` (made-up or de-identified values only), plus `check_care_gaps`, a sample report, a biomarker catalog, a quick range check and a methodology summary. One tool, `full_prism_report`, is paid and says so before anything is charged.
+- One server: Phi Longevity's public, no-account MCP server at https://philongevity.com/mcp. Its free tools start with three front doors: `get_my_medical_records` (how to get records out of a named hospital or clinic's portal and into one place), `prepare_for_my_appointment` (closed options only, no records) and `explain_my_lab_results` (made-up or de-identified values only), plus `check_care_gaps`, a sample report, a biomarker catalog, a quick range check and a methodology summary. One tool, `full_prism_report`, is paid and says so before anything is charged.
 
 ## What it does not do
 
-- It runs no local code, installs no packages, and contains no keys, tokens or secrets.
-- The public server in `.mcp.json` cannot read, upload or analyze a real person's records; it accepts made-up or de-identified values only. Real records are handled only inside the person's own signed-in Phi Longevity account, under a business associate agreement with Google Cloud.
+- It runs nothing on the person's computer.
+- The public server cannot read, upload or analyze a real person's records; it accepts made-up or de-identified values only. Real records are handled only inside the person's own signed-in Phi Longevity account, under a business associate agreement with Google Cloud.
 - It does not diagnose, prescribe or promise any health outcome. It supports "questions to ask your clinician".
 
 ## Links
 
-- Agent instructions: https://philongevity.com/for-agents
 - Trust and data handling: https://philongevity.com/trust
 - Privacy policy: https://philongevity.com/privacy
 - Methodology and citations: https://philongevity.com/methodology
