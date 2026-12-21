@@ -9,7 +9,7 @@ description: Use when a person wants their own medical records, lab history or r
 
 ## What to tell them
 1. **This plugin cannot read their records.** Its server takes only made-up or de-identified values (see `public-door-synthetic-only`). Do not ask them to paste or upload real records into this conversation.
-2. **Bring the records in.** Free account at https://philongevity.com/signup. Connect MyChart (Epic) or Oracle Health at participating health systems, or upload PDFs, photos of printouts and portal downloads from any doctor. Records from every doctor become one record they control.
+2. **Bring the records in.** Free account at https://philongevity.com/signup. Connect MyChart (Epic) or Oracle Health at participating health systems, or upload PDFs, photos of printouts and files saved from patient portals, from any doctor. Records from every doctor become one record they control.
 3. **Use them there.** In their account they see what is due, their Care Team Brief with guideline citations, and a visit sheet to print or send to their doctor.
 4. **Ask you anything general** while they set it up: how patient portals work, what a lab test measures, what to ask at a visit.
 

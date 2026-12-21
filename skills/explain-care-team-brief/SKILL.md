@@ -6,7 +6,7 @@ description: Use when a person asks what a Phi Longevity Care Team Brief or PRIS
 # Explaining a Care Team Brief
 
 ## What it is
-A one-page summary built from a person's own records for the clinicians on their care team. It lists key results and trends, what appears missing or overdue, and questions worth raising, each tied to a published guideline.
+A one-page summary built from a person's own records for the clinicians on their care team. It lists the main results and trends, what appears missing or overdue, and questions worth raising, each tied to a published guideline.
 
 ## How to explain it
 - Say what each part means in plain words: results in range versus out of range, what the number does not tell you by itself, what is worth checking alongside it.
