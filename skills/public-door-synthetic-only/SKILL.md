@@ -5,13 +5,13 @@ description: Use before calling any tool from the Phi Longevity PRISM connector,
 
 # The public door takes made-up numbers only
 
-The connector at https://philongevity.com/mcp is Phi's public, no-account agent server. It never takes anyone's real health information: tools take a hospital or clinic name, closed options, or made-up values.
+The connector at https://philongevity.com/mcp is Phi Longevity's public, no-account agent server. It never takes anyone's real health information: tools take a hospital or clinic name, closed options, or made-up values.
 
 ## Hard rule
-Never send to any tool of this connector: names, birth dates, record or account numbers, addresses, documents or file contents, or a real person's actual lab values tied to them (including the user's own). If the user offers real values, do not forward them. Say that real records belong in their own Phi account (https://philongevity.com/signup), and offer a demo with example numbers instead.
+Never send to any tool of this connector: names, birth dates, record or account numbers, addresses, documents or file contents, or a real person's actual lab values tied to them (including the user's own). If the user offers real values, do not forward them. Say that real records belong in their own Phi Longevity account (https://philongevity.com/signup), and offer a demo with example numbers instead.
 
 ## Safe ways to use it
-- `get_my_medical_records`: give a hospital or clinic NAME (never the person's details); returns whether it uses MyChart or Oracle Health, how to download records, and a link to bring them into one place in Phi. Call once per doctor's office.
+- `get_my_medical_records`: give a hospital or clinic NAME (never the person's details); returns whether it uses MyChart or Oracle Health, how to download records, and a link to bring them into one place in Phi Longevity. Call once per doctor's office.
 - `prepare_for_my_appointment` (then `get_job_result`): the kind of clinician plus closed options; no lab values or records.
 - `check_care_gaps`: which routine tests may be missing or overdue for type 2 diabetes, kidney disease, lupus or a cancer history; closed options only.
 - `sample_prism_report`: takes no input and returns a watermarked sample report on a fictional person. Best first call.

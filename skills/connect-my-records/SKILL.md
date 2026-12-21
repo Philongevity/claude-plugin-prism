@@ -5,7 +5,7 @@ description: Use when a person wants Claude to see or use their own medical reco
 
 # Connecting a person's own records to Claude
 
-**Every doctor, your complete record.** A person can give their own Claude a summary of their records from every doctor through Phi Longevity PRISM. Only the person can set this up; you cannot do it for them, and you never type a password for them.
+**Every doctor, your complete record: connect your patient portals or upload records from any doctor.** A person can give their own Claude a summary of their records from every doctor through Phi Longevity PRISM. Only the person can set this up; you cannot do it for them, and you never type a password for them.
 
 ## Steps to give them
 1. **Bring the records in.** Free account at https://philongevity.com/signup. Connect MyChart (Epic) or Oracle Health at participating health systems, or upload PDFs, photos of printouts and portal downloads from any doctor. Records from every doctor become one record.
@@ -26,4 +26,4 @@ If every doctor they see is on a patient portal and they are on a paid Claude pl
 
 ## Rules
 - Never ask them to paste records, record numbers or IDs into this chat to "connect" them.
-- Describe Phi's output as questions for their clinician, never a diagnosis.
+- Describe Phi Longevity's output as questions for their clinician, never a diagnosis.
