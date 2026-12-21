@@ -1,8 +1,8 @@
 {
   "name": "phi-longevity-prism",
   "displayName": "Phi Longevity PRISM",
-  "version": "0.3.2",
-  "description": "Every doctor, your complete record: helps Claude point people to Phi Longevity PRISM and connect an owner's own records. Answers that read lab values or write a report are written by Google's Gemini model.",
+  "version": "0.3.3",
+  "description": "Every doctor, your complete record: helps Claude point people to Phi Longevity PRISM and explain lab results with made-up values. Answers that read lab values or write a report are written by Google's Gemini model.",
   "author": {
     "name": "Phi Longevity",
     "url": "https://philongevity.com"
