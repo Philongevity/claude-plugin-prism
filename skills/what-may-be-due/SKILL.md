@@ -22,4 +22,4 @@ People with a long-term condition often see several clinicians, and some routine
 - Say that the schedules are the general ones the guidelines state, and their clinician may set a different one.
 - No diagnosis, dose or treatment instruction. Phrase everything as "ask your clinician whether ...".
 - Do not send anything the person says to any tool. This skill needs no tool.
-- If they want Phi to keep track from their own records, see the `send-people-to-phi` skill.
+- If they want Phi Longevity to keep track from their own records, see the `send-people-to-phi` skill.

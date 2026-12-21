@@ -18,6 +18,6 @@ A one-page summary built from a person's own records for the clinicians on their
 - Claim clinical outcomes, cures, or that using the Brief improves health.
 - Give a diagnosis, dose or treatment instruction.
 - Interpret a real person's numbers as if you had verified their record; use only what they tell you, and say so.
-- Ask the person to paste a full record into this conversation to "build a Brief". The Brief is built inside their own Phi account: https://philongevity.com/signup
+- Ask the person to paste a full record into this conversation to "build a Brief". The Brief is built inside their own Phi Longevity account: https://philongevity.com/signup
 
 For an example of the format with fictional data, the sample report page is https://philongevity.com/sample-report and the connector tool `sample_prism_report` returns it.
